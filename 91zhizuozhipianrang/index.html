@@ -1,0 +1,932 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91制作制片_影视后期制作团队_广告片拍摄制作服务</title>
+<meta name="description" content="91制作制片是专注影视广告片、品牌宣传片与短视频的制片团队，提供前期策划、拍摄执行、后期制作与交付全流程服务，覆盖数十个城市的拍摄落地。">
+<meta name="keywords" content="91制作制片,影视制作,广告片拍摄,宣传片制作,后期制作">
+<meta name="author" content="91制作制片">
+<meta property="og:title" content="91制作制片_影视后期制作团队_广告片拍摄制作服务">
+<meta property="og:description" content="一站式影视制作与制片服务，从创意策划到成片交付，91制作制片让每一个镜头都有价值。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91制作制片",
+  "alternateName": "91制作制片影视团队",
+  "description": "专注广告片、品牌宣传片与短视频的一站式影视制作制片机构，提供策划、拍摄、后期与交付全流程服务。",
+  "url": "https://www.example.com/",
+  "foundingDate": "2015-06-18",
+  "areaServed": "全国",
+  "email": "studio@91production.example.com",
+  "telephone": "+86-400-091-0091",
+  "sameAs": [
+    "https://www.example.com/weibo",
+    "https://www.example.com/video"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "name": "影视广告片全案制作",
+    "description": "含创意策划、分镜脚本、拍摄执行、后期制作与成片交付",
+    "priceCurrency": "CNY",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9279;
+  --brand-3:#0f3d33;
+  --accent:#e08a2f;
+  --accent-2:#f2b05e;
+  --ink:#1b2b2a;
+  --ink-2:#4a5b59;
+  --line:#d7e2df;
+  --bg:#f3f8f6;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(15,61,51,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,3.2vw,2rem);}
+h3{font-size:clamp(1.08rem,2.1vw,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部进度条 */
+#progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  z-index:99;transition:width .12s linear;
+}
+
+/* 导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-3);letter-spacing:.02em;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(31,111,92,.28);
+}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e6f2ee;color:var(--brand-3);}
+.nav-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1.1rem;border-radius:999px;
+  font-weight:600;transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,111,92,.3);color:#fff !important;background:var(--brand-2);}
+.burger{
+  display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:11px;right:11px;height:2px;background:var(--brand-3);border-radius:2px;
+  transition:transform .25s,opacity .2s;
+}
+.burger span:nth-child(1){top:14px;}
+.burger span:nth-child(2){top:20px;}
+.burger span:nth-child(3){top:26px;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(11,45,38,.94) 8%,rgba(24,86,70,.82) 55%,rgba(31,111,92,.62) 100%),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3.5rem,9vw,7rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at center,rgba(224,138,47,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1.1rem;text-transform:uppercase;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent-2);}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);margin-bottom:.55em;}
+.hero h1 em{color:var(--accent-2);font-style:normal;}
+.hero p{color:rgba(255,255,255,.88);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#26160a;}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,138,47,.4);color:#26160a;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:#fff;color:var(--brand-3);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem;}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2.6vw,1.6rem);color:#fff;}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78);}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:1.1rem;
+  box-shadow:0 20px 50px rgba(8,38,31,.35);
+}
+.hero-card h3{font-size:1rem;margin-bottom:.6em;color:var(--brand-3);}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;}
+.hero-card ul{list-style:none;margin:.9rem 0 0;padding:0;display:grid;gap:.45rem;font-size:.9rem;color:var(--ink-2);}
+.hero-card li{display:flex;gap:.5rem;align-items:flex-start;}
+.hero-card li::before{content:"▹";color:var(--brand-2);flex:0 0 auto;}
+
+/* 通用区块 */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:66ch;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);}
+.alt{background:var(--bg-2);}
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+/* 服务卡片 */
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd6d0;}
+.card:hover::before{transform:scaleX(1);}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#e6f2ee;color:var(--brand);margin-bottom:.9rem;
+}
+.card h3{color:var(--brand-3);}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0;}
+
+/* 筛选 + 作品 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.28);}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,146,121,.16);}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.work img{aspect-ratio:16/10;object-fit:cover;border-radius:0;}
+.work-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.work-body .tag{font-size:.75rem;color:var(--brand-2);letter-spacing:.08em;font-weight:700;}
+.work-body h3{font-size:1.02rem;margin:0;color:var(--brand-3);}
+.work-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1;}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem;}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;font-family:inherit;
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand);}
+.like.on{background:#fdeee0;border-color:var(--accent);color:#a45c10;font-weight:600;}
+.fav{
+  border:none;background:none;cursor:pointer;font-size:1.1rem;line-height:1;color:#b9c9c4;
+  transition:transform .2s,color .2s;
+}
+.fav:hover{transform:scale(1.15);}
+.fav.on{color:var(--accent);}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 流程时间线 */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.timeline li:hover{border-color:#bfd6d0;box-shadow:var(--shadow);}
+.timeline .num{
+  font-weight:800;font-size:1.5rem;color:var(--brand-2);line-height:1;
+  display:grid;place-items:center;background:#e6f2ee;border-radius:12px;height:52px;
+}
+.timeline h3{margin:0 0 .3em;font-size:1.02rem;color:var(--brand-3);}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* 数据 / 团队 */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.member{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;
+  transition:transform .25s,box-shadow .25s;
+}
+.member:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.member img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50%;margin-bottom:.8rem;}
+.member h3{font-size:.98rem;margin:0 0 .2em;color:var(--brand-3);}
+.member span{font-size:.84rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand-3);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary:hover{background:#f4faf8;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-2);flex:0 0 auto;transition:transform .25s;}
+.faq details[open] summary::after{content:"−";}
+.faq .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+.contact-card{background:var(--brand-3);color:#e8f3f0;border-radius:20px;padding:1.6rem;}
+.contact-card h3{color:#fff;}
+.contact-card a{color:var(--accent-2);}
+.contact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;font-size:.93rem;}
+.contact-list li{display:flex;gap:.6rem;align-items:flex-start;}
+.contact-list b{color:#fff;font-weight:600;}
+form{display:grid;gap:.9rem;}
+label{font-size:.86rem;font-weight:600;color:var(--ink-2);display:block;margin-bottom:.3rem;}
+input[type=text],input[type=email],textarea,select{
+  width:100%;padding:.72rem .9rem;border:1px solid var(--line);border-radius:12px;background:#fff;
+  font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,146,121,.16);}
+textarea{min-height:110px;resize:vertical;}
+.form-note{font-size:.82rem;color:var(--ink-2);}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-3);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(8,38,31,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 页脚 */
+footer{background:#0f2c26;color:#b8d2cb;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7em;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer a{color:#b8d2cb;}
+footer a:hover{color:var(--accent-2);}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.84rem;color:#8fb0a8;}
+
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,92,.35);opacity:0;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;z-index:70;
+}
+#toTop.show{opacity:1;transform:translateY(0);}
+#toTop:hover{background:var(--brand-2);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4,.team{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(15,61,51,.12);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;}
+  nav a{padding:.7rem .8rem;border-radius:10px;}
+  .nav-cta{text-align:center;margin-top:.4rem;}
+  .g3,.g2,.g4,.team{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .hero-stats div{padding:.7rem;}
+  .contact-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .timeline li{grid-template-columns:52px 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">
+      <span class="mark">91</span>
+      <span>91制作制片</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">制片服务</a></li>
+        <li><a href="#works">项目案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#team">团队配置</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge"><i></i>影视制作 · 制片服务 · 全流程交付</span>
+        <h1>91制作制片：让每一个镜头<em>都有确定的落点</em></h1>
+        <p>从创意脚本到成片上线，91制作制片以制片统筹的方式管理项目节奏、预算与人效，为品牌方、电商团队与内容机构提供广告片、宣传片、短视频的拍摄与后期制作服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取制作报价</a>
+          <a class="btn btn-ghost" href="#works">查看项目案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>760+</strong><span>年度交付片量</span></div>
+          <div><strong>38城</strong><span>拍摄落地城市</span></div>
+          <div><strong>11年</strong><span>团队从业经验</span></div>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>本周可排期项目</h3>
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="91制作制片摄影棚内正在进行广告片拍摄布光" loading="lazy">
+        <ul>
+          <li>品牌TVC广告片｜3天棚拍＋2天后期</li>
+          <li>产品短视频｜当日拍摄、48小时交付</li>
+          <li>企业宣传片｜多机位采访＋航拍组合</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 制片服务 -->
+  <section id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Production Services</span>
+        <h2>91制作制片的四类核心服务</h2>
+        <p>我们把影视制作拆解成可以管控的模块：创意、拍摄、后期与交付。制片团队负责在预算与时间之间找到平衡，让创意不止停留在分镜上。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="ico">🎬</div>
+          <h3>广告片拍摄制作</h3>
+          <p>面向新品发布与品牌升级，从创意提案、分镜脚本到棚拍与外景执行，输出15秒、30秒与60秒多版本素材，适配电视、信息流与户外屏幕。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🏢</div>
+          <h3>企业宣传片制作</h3>
+          <p>以真实访谈与场景纪实为主，配合航拍、动画包装与数据可视化，呈现企业的生产能力、团队面貌与服务流程，适合招商与招聘场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico">⚡</div>
+          <h3>短视频与内容制作</h3>
+          <p>针对电商与社交平台，提供批量短视频拍摄、口播棚录与竖屏适配；单日产能可达数十条，配套选题库与脚本模板，降低长期内容成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🎚️</div>
+          <h3>后期制作与整片交付</h3>
+          <p>剪辑、调色、音效、字幕与多版本压制一体完成，制片制片人会同步交付项目素材归档与版权说明，方便后续二次传播使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目案例 -->
+  <section id="works" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2>可检索的项目案例库</h2>
+        <p>按类型筛选或直接搜索关键词，查看91制作制片近期执行的项目类型与交付要点。点击卡片右下角可收藏，点赞数会实时变化。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="输入关键词，如：美妆、家电、航拍、口播" aria-label="搜索项目案例">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="广告片" type="button">广告片</button>
+        <button class="chip" data-filter="宣传片" type="button">宣传片</button>
+        <button class="chip" data-filter="短视频" type="button">短视频</button>
+        <button class="chip" data-filter="纪录片" type="button">纪录片</button>
+      </div>
+
+      <div class="grid g3" id="worksGrid">
+        <article class="work" data-type="广告片" data-key="美妆 新品 瓶身 高光">
+          <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=800&q=70" alt="美妆新品广告片拍摄现场，瓶身在柔光箱下呈现高光质感" loading="lazy">
+          <div class="work-body">
+            <span class="tag">广告片</span>
+            <h3>美妆新品30秒TVC</h3>
+            <p>棚内水景台与产品微距结合，两天完成12个镜次，交付横屏与竖屏双版本。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="fav" type="button" aria-label="收藏美妆新品TVC案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="宣传片" data-key="智能 家电 工厂 产线 航拍">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="智能家电企业宣传片拍摄，工厂产线航拍与机械臂特写" loading="lazy">
+          <div class="work-body">
+            <span class="tag">宣传片</span>
+            <h3>智能制造企业宣传片</h3>
+            <p>以产线航拍与工程师访谈交叉剪辑，突出制造能力与交付周期。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="96">♥ <span>96</span></button>
+              <button class="fav" type="button" aria-label="收藏智能制造企业宣传片案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="短视频" data-key="口播 电商 竖屏 批量 直播">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="竖屏短视频口播拍摄，主播在环形灯前介绍产品" loading="lazy">
+          <div class="work-body">
+            <span class="tag">短视频</span>
+            <h3>电商竖屏口播矩阵</h3>
+            <p>单日拍摄28条竖屏口播，统一调色与字幕样式，48小时内批量交付。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="214">♥ <span>214</span></button>
+              <button class="fav" type="button" aria-label="收藏电商竖屏口播矩阵案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="广告片" data-key="饮料 夏日 户外 运动">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="夏日饮料广告片户外拍摄，运动场景与逆光构图" loading="lazy">
+          <div class="work-body">
+            <span class="tag">广告片</span>
+            <h3>夏日饮料户外广告</h3>
+            <p>沿海公路与球场两处外景，采用逆光与高帧率拍摄，强化清凉感。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="73">♥ <span>73</span></button>
+              <button class="fav" type="button" aria-label="收藏夏日饮料户外广告案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="纪录片" data-key="非遗 手艺 人物 匠人 长镜头">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="非遗手艺人纪录片拍摄，木工工作台与手工工具特写" loading="lazy">
+          <div class="work-body">
+            <span class="tag">纪录片</span>
+            <h3>非遗手艺人纪实短片</h3>
+            <p>连续三天跟拍，保留手工制作的原声与长镜头，成片12分钟。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="151">♥ <span>151</span></button>
+              <button class="fav" type="button" aria-label="收藏非遗手艺人纪实短片案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="宣传片" data-key="城市 文旅 航拍 夜景">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="城市文旅宣传片拍摄，航线穿越山谷的航拍画面" loading="lazy">
+          <div class="work-body">
+            <span class="tag">宣传片</span>
+            <h3>城市文旅形象宣传片</h3>
+            <p>航拍与延时结合，覆盖清晨、正午与夜景三个时段的光线层次。</p>
+            <div class="work-foot">
+              <button class="like" type="button" data-count="118">♥ <span>118</span></button>
+              <button class="fav" type="button" aria-label="收藏城市文旅形象宣传片案例">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2>91制作制片的六步制片流程</h2>
+        <p>制作制片的价值在于把不可控变成可排期。每一个项目都按固定节点推进，关键节点由制片人与客户共同确认。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="num">01</span>
+          <div>
+            <h3>需求诊断与预算校准</h3>
+            <p>明确传播目标、投放渠道与片长，同步核算场地、演员、器材与后期工时，输出一份可执行的预算区间。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <div>
+            <h3>创意策划与分镜脚本</h3>
+            <p>围绕核心卖点撰写创意概念，绘制分镜并标注镜头运动与光线，提前规避现场执行中的沟通成本。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <div>
+            <h3>筹备与资源调度</h3>
+            <p>完成场地勘景、演员试镜、器材清单与通告单排布，制片助理逐项核对，确保开机日人、机、料齐备。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <div>
+            <h3>现场拍摄执行</h3>
+            <p>导演、摄影指导与制片三线并行，现场按镜次表推进，监看回放确认可用素材，当日完成素材备份。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">05</span>
+          <div>
+            <h3>后期制作与审核</h3>
+            <p>粗剪定节奏，精剪定情绪，调色与音效同步进行；每轮修改以时间码批注，避免反复沟通。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num">06</span>
+          <div>
+            <h3>多版本交付与归档</h3>
+            <p>按投放平台输出不同比例与码率的成片，并整理素材清单、字幕文件与授权说明，便于长期二次使用。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Crew</span>
+        <h2>稳定配置的核心制作班底</h2>
+        <p>91制作制片采用制片统筹制，核心成员长期固定合作，避免临时组队带来的质量波动。以下是常驻主创岗位。</p>
+      </div>
+      <div class="team">
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="91制作制片制片人，负责项目预算与排期统筹" loading="lazy">
+          <h3>制片人 · 陈屿</h3>
+          <span>统筹预算与全流程排期</span>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="91制作制片导演，负责创意构思与现场调度" loading="lazy">
+          <h3>导演 · 林知夏</h3>
+          <span>广告片创意与现场调度</span>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=500&q=70" alt="91制作制片摄影指导，负责镜头语言与光线设计" loading="lazy">
+          <h3>摄影指导 · 周牧</h3>
+          <span>镜头语言与灯光设计</span>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=70" alt="91制作制片后期主管，负责剪辑调色与成片交付" loading="lazy">
+          <h3>后期主管 · 苏澈</h3>
+          <span>剪辑、调色与成片交付</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于制作制片，你可能想了解</h2>
+        <p>以下问题来自客户沟通中高频出现的疑问，点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一条广告片的制作周期通常需要多久？</summary>
+          <div class="answer">常规品牌广告片从创意确认到成片交付约15至25个工作日。若为简单产品短视频，可在3至5个工作日内完成拍摄与后期。具体周期会在立项时按拍摄天数、后期轮次与审核流程共同确认。</div>
+        </details>
+        <details>
+          <summary>91制作制片如何控制项目预算？</summary>
+          <div class="answer">预算由制片人统一管理，按创意、场地、演员、器材、后期五项拆分。执行前提供明细清单，拍摄中如需调整，会在当日形成变更记录并同步给客户，避免结算阶段出现偏差。</div>
+        </details>
+        <details>
+          <summary>后期修改次数是怎么约定的？</summary>
+          <div class="answer">常规项目包含两轮整体修改，每轮修改以时间码批注提交。超出约定轮次或涉及创意方向调整的，会按工时另行核算。我们建议在粗剪阶段完成大部分方向性沟通，效率更高。</div>
+        </details>
+        <details>
+          <summary>团队可以到其他城市拍摄吗？</summary>
+          <div class="answer">可以。91制作制片已在38个城市完成过拍摄落地，包含场地联络、当地剧务与设备租赁对接。异地项目会提前提供执行方案与差旅预算，方便客户统筹决策。</div>
+        </details>
+        <details>
+          <summary>成片素材的版权和使用范围如何说明？</summary>
+          <div class="answer">项目交付时会提供素材清单与授权说明，明确成片及原始素材的使用范围。涉及第三方音乐、字体与影像素材的部分，会一并提供授权凭证，便于品牌方在多个渠道长期使用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>预约一次制作需求沟通</h2>
+        <p>告诉我们片子的用途、期望时长和上线时间，制片人会在一个工作日内回复可行方案与预算区间。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>91制作制片 · 商务与制片</h3>
+          <p>我们更愿意先了解传播目标，再讨论拍摄形式。电话、邮箱与微信均可对接，工作日9:30至19:00在线。</p>
+          <ul class="contact-list">
+            <li><b>电话：</b><a href="tel:4000910091">400-091-0091</a></li>
+            <li><b>邮箱：</b><a href="mailto:studio@91production.example.com">studio@91production.example.com</a></li>
+            <li><b>制作基地：</b>华东 · 创意办公区与200㎡摄影棚联动</li>
+            <li><b>拍摄覆盖：</b>全国38城，支持异地剧组落地</li>
+          </ul>
+          <p style="margin-top:1.2rem;font-size:.86rem;color:#a9c9c2;">项目咨询建议附上参考链接与预算范围，沟通效率更高。</p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div>
+            <label for="cname">称呼</label>
+            <input id="cname" name="name" type="text" placeholder="您希望我们如何称呼" autocomplete="name">
+          </div>
+          <div>
+            <label for="cmail">联系方式</label>
+            <input id="cmail" name="mail" type="email" placeholder="邮箱或手机号" autocomplete="email">
+          </div>
+          <div>
+            <label for="ctype">项目类型</label>
+            <select id="ctype" name="type">
+              <option>广告片拍摄制作</option>
+              <option>企业宣传片制作</option>
+              <option>短视频与内容制作</option>
+              <option>后期制作与剪辑</option>
+            </select>
+          </div>
+          <div>
+            <label for="cmsg">需求描述</label>
+            <textarea id="cmsg" name="msg" placeholder="例如：新品短视频，需要3条竖屏，期望两周内上线"></textarea>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">提交需求</button>
+          </div>
+          <p class="form-note">提交后我们会记录您的需求信息，仅用于项目沟通与报价，不会用于其他用途。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>91制作制片</h3>
+        <p style="max-width:38ch;">专注广告片、宣传片与短视频的影视制作制片服务，以制片统筹方式保障创意落地与交付稳定。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#service">制片服务</a></li>
+          <li><a href="#works">项目案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#contact">预约沟通</a></li>
+          <li><a href="mailto:studio@91production.example.com">商务邮箱</a></li>
+          <li><a href="tel:4000910091">400-091-0091</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 91制作制片 · 影视制作与制片服务 · 本页内容用于展示制作流程与服务能力</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 顶部阅读进度 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    updateProgress();
+    if (window.scrollY > 420) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 提示 toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索 */
+  var grid = document.getElementById('worksGrid');
+  var works = Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function render(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    works.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var keys = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var typeOk = (activeFilter === 'all') || (type === activeFilter);
+      var kwOk = !kw || keys.toLowerCase().indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    var empty = grid.querySelector('.empty');
+    if (visible === 0){
+      if (!empty){
+        empty = document.createElement('p');
+        empty.className = 'empty';
+        empty.textContent = '暂未找到匹配的案例，试试更换关键词，例如「广告片」「航拍」「口播」。';
+        grid.appendChild(empty);
+      }
+    } else if (empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      render();
+    });
+  });
+
+  searchInput.addEventListener('input', render);
+  searchBtn.addEventListener('click', function(){
+    render();
+    var kw = searchInput.value.trim();
+    showToast(kw ? '已按「' + kw + '」筛选项目案例' : '已显示全部项目案例');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); render(); }
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if (likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if (likeBtn.classList.contains('on')){
+        likeBtn.classList.remove('on');
+        span.textContent = base;
+      } else {
+        likeBtn.classList.add('on');
+        span.textContent = base + 1;
+        showToast('已为该项目点赞');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav');
+    if (favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★' : '☆';
+      favBtn.setAttribute('aria-label', on ? '取消收藏该案例' : '收藏该案例');
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* 平滑锚点（兼容旧浏览器） */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if (id.length > 1){
+        var el = document.querySelector(id);
+        if (el){
+          e.preventDefault();
+          el.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+    });
+  });
+
+  /* 联系表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var mail = document.getElementById('cmail').value.trim();
+    var msg = document.getElementById('cmsg').value.trim();
+    if (!name || !mail || !msg){
+      showToast('请填写称呼、联系方式与需求描述');
+      return;
+    }
+    if (mail.indexOf('@') === -1 && !/^1\d{10}$/.test(mail)){
+      showToast('请填写有效的邮箱或手机号');
+      return;
+    }
+    showToast('需求已提交，制片人将在一个工作日内联系您');
+    form.reset();
+  });
+
+  onScroll();
+  render();
+})();
+</script>
+</body>
+</html>
